@@ -1,0 +1,9 @@
+file,url,retrieved_utc,bytes,sha256,vintage
+sales_train_validation.csv,https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip,2026-12-14T10:12:01+00:00,119440050,a4bb02b2f900543fdc78f5b4b4dc32eb606ae78bbb98baf088a976aa7f8c1d07,M5 accuracy files as mirrored by Nixtla
+calendar.csv,https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip,2026-12-14T10:12:02+00:00,112477,568d0fe5f41790142379698732908e4e57432c1c6396f3f59fb880a9c2b54231,M5 accuracy files as mirrored by Nixtla
+sell_prices.csv,https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip,2026-12-14T10:12:05+00:00,237073689,5c7cf045b1abbdc8d5007809c40b3682c5216075937f93e2cef01caddc4a30d9,M5 accuracy files as mirrored by Nixtla
+alfred_tsi.csv,https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=TSIFRGHT&vintage_date=<date>,2026-12-14T10:32:25+00:00,514812,debc4297059a33bdebccf0a6f95bde3fcbcd1651cf540b99bc96f4394d5f92a7,ALFRED weekly snapshots 2014-08-04 to 2016-04-25
+alfred_cpi.csv,https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIAUCSL&vintage_date=<date>,2026-12-14T10:37:06+00:00,2312018,cedb5b59e24b8971ad154a41c75ef2e1c6d3f9a808e74380a63b2fe59a2e4918,ALFRED weekly snapshots 2014-08-04 to 2016-04-25
+alfred_ics.csv,https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=UMCSENT&vintage_date=<date>,2026-12-14T10:41:55+00:00,1230369,edd5ea3be2ed4f42f0bbf504838e8f72d0eaa58c66584456aa9c8d82aee19984,ALFRED weekly snapshots 2014-08-04 to 2016-04-25
+alfred_unemployment.csv,https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=UNRATE&vintage_date=<date>,2026-12-14T10:52:12+00:00,2135568,63a661118074d8d8e77ba03b7991e211c2a7b157f3c434d0ec6f70337d536b8d,ALFRED weekly snapshots 2014-08-04 to 2016-04-25
+michigan_ics.csv,https://www.sca.isr.umich.edu/files/tbmics.csv,2026-12-14T10:12:08+00:00,12283,48002174ac4187e0f748552bce50cc1a95807d7f7802c746d92e9f7ad7c15697,"current values; reference only, not a model input"

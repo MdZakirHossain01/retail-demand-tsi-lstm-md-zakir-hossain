@@ -1,0 +1,7 @@
+lags: [1, 2, 3, 7, 14, 28]
+rolling_windows: [7, 28]
+price_window: 28
+regimes:
+  no_macro: []
+  tsi_only: [tsi]
+  macro: [tsi, cpi, ics, unemployment]

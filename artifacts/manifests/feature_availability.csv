@@ -1,0 +1,5 @@
+variable,series,native_frequency,daily_alignment,min_days_snapshot_before_target,min_observation_age_days,max_observation_age_days,distinct_values_used,rows_using_future_snapshot,rows_using_reconstructed_snapshot
+tsi,TSIFRGHT,monthly,forward fill from snapshot,1,72,110,17,0,41
+cpi,CPIAUCSL,monthly,forward fill from snapshot,1,49,91,22,0,0
+ics,UMCSENT,monthly,forward fill from snapshot,1,28,64,20,0,0
+unemployment,UNRATE,monthly,forward fill from snapshot,1,35,72,12,0,0

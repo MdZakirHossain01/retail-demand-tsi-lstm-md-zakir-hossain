@@ -1,0 +1,161 @@
+[
+ {
+  "file": "sales_train_validation.csv",
+  "url": "https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip",
+  "retrieved_utc": "2026-12-14T10:12:01+00:00",
+  "bytes": 119440050,
+  "sha256": "a4bb02b2f900543fdc78f5b4b4dc32eb606ae78bbb98baf088a976aa7f8c1d07",
+  "rows": 30490,
+  "columns": [
+   "item_id",
+   "dept_id",
+   "cat_id",
+   "store_id",
+   "state_id",
+   "d_1",
+   "d_2",
+   "d_3",
+   "d_4",
+   "d_5",
+   "d_6",
+   "d_7"
+  ],
+  "column_count": 1918,
+  "first_date": null,
+  "last_date": null,
+  "vintage": "M5 accuracy files as mirrored by Nixtla"
+ },
+ {
+  "file": "calendar.csv",
+  "url": "https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip",
+  "retrieved_utc": "2026-12-14T10:12:02+00:00",
+  "bytes": 112477,
+  "sha256": "568d0fe5f41790142379698732908e4e57432c1c6396f3f59fb880a9c2b54231",
+  "rows": 1969,
+  "columns": [
+   "date",
+   "wm_yr_wk",
+   "weekday",
+   "wday",
+   "month",
+   "year",
+   "event_name_1",
+   "event_type_1",
+   "event_name_2",
+   "event_type_2",
+   "snap_CA",
+   "snap_TX"
+  ],
+  "column_count": 13,
+  "first_date": "2011-01-29",
+  "last_date": "2016-06-19",
+  "vintage": "M5 accuracy files as mirrored by Nixtla"
+ },
+ {
+  "file": "sell_prices.csv",
+  "url": "https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip",
+  "retrieved_utc": "2026-12-14T10:12:05+00:00",
+  "bytes": 237073689,
+  "sha256": "5c7cf045b1abbdc8d5007809c40b3682c5216075937f93e2cef01caddc4a30d9",
+  "rows": 6841121,
+  "columns": [
+   "store_id",
+   "item_id",
+   "wm_yr_wk",
+   "sell_price"
+  ],
+  "column_count": 4,
+  "first_date": null,
+  "last_date": null,
+  "vintage": "M5 accuracy files as mirrored by Nixtla"
+ },
+ {
+  "file": "alfred_tsi.csv",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=TSIFRGHT&vintage_date=<date>",
+  "retrieved_utc": "2026-12-14T10:32:25+00:00",
+  "bytes": 514812,
+  "sha256": "debc4297059a33bdebccf0a6f95bde3fcbcd1651cf540b99bc96f4394d5f92a7",
+  "rows": 16705,
+  "columns": [
+   "vintage_date",
+   "observation_date",
+   "value",
+   "reconstructed"
+  ],
+  "column_count": 4,
+  "first_date": "2000-01-01",
+  "last_date": "2016-02-01",
+  "vintage": "ALFRED weekly snapshots 2014-08-04 to 2016-04-25"
+ },
+ {
+  "file": "alfred_cpi.csv",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIAUCSL&vintage_date=<date>",
+  "retrieved_utc": "2026-12-14T10:37:06+00:00",
+  "bytes": 2312018,
+  "sha256": "cedb5b59e24b8971ad154a41c75ef2e1c6d3f9a808e74380a63b2fe59a2e4918",
+  "rows": 74651,
+  "columns": [
+   "vintage_date",
+   "observation_date",
+   "value",
+   "reconstructed"
+  ],
+  "column_count": 4,
+  "first_date": "1947-01-01",
+  "last_date": "2016-03-01",
+  "vintage": "ALFRED weekly snapshots 2014-08-04 to 2016-04-25"
+ },
+ {
+  "file": "alfred_ics.csv",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=UMCSENT&vintage_date=<date>",
+  "retrieved_utc": "2026-12-14T10:41:55+00:00",
+  "bytes": 1230369,
+  "sha256": "edd5ea3be2ed4f42f0bbf504838e8f72d0eaa58c66584456aa9c8d82aee19984",
+  "rows": 40865,
+  "columns": [
+   "vintage_date",
+   "observation_date",
+   "value",
+   "reconstructed"
+  ],
+  "column_count": 4,
+  "first_date": "1978-01-01",
+  "last_date": "2016-03-01",
+  "vintage": "ALFRED weekly snapshots 2014-08-04 to 2016-04-25"
+ },
+ {
+  "file": "alfred_unemployment.csv",
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=UNRATE&vintage_date=<date>",
+  "retrieved_utc": "2026-12-14T10:52:12+00:00",
+  "bytes": 2135568,
+  "sha256": "63a661118074d8d8e77ba03b7991e211c2a7b157f3c434d0ec6f70337d536b8d",
+  "rows": 73604,
+  "columns": [
+   "vintage_date",
+   "observation_date",
+   "value",
+   "reconstructed"
+  ],
+  "column_count": 4,
+  "first_date": "1948-01-01",
+  "last_date": "2016-03-01",
+  "vintage": "ALFRED weekly snapshots 2014-08-04 to 2016-04-25"
+ },
+ {
+  "file": "michigan_ics.csv",
+  "url": "https://www.sca.isr.umich.edu/files/tbmics.csv",
+  "retrieved_utc": "2026-12-14T10:12:08+00:00",
+  "bytes": 12283,
+  "sha256": "48002174ac4187e0f748552bce50cc1a95807d7f7802c746d92e9f7ad7c15697",
+  "rows": 679,
+  "columns": [
+   "Month",
+   "YYYY",
+   "ICS_ALL"
+  ],
+  "column_count": 3,
+  "first_date": null,
+  "last_date": null,
+  "vintage": "current values; reference only, not a model input"
+ }
+]

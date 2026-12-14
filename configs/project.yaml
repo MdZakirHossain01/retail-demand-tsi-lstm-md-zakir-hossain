@@ -1,0 +1,40 @@
+project_owner: "Md Zakir Hossain"
+github_username: "MdZakirHossain01"
+github_repository: "retail-demand-tsi-lstm-md-zakir-hossain"
+paths:
+  raw: data/raw
+  processed: data/processed
+  artifacts: artifacts
+  tables: tables
+  figures: figures
+data:
+  m5_url: "https://github.com/Nixtla/m5-forecasts/raw/main/datasets/m5.zip"
+  alfred_url: "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id={series}&vintage_date={vintage}"
+  michigan_url: "https://www.sca.isr.umich.edu/files/tbmics.csv"
+  macro_series:
+    tsi: TSIFRGHT      # BTS Freight Transportation Services Index, seasonally adjusted
+    cpi: CPIAUCSL      # BLS CPI-U, all items
+    ics: UMCSENT       # University of Michigan sentiment
+    unemployment: UNRATE
+  snapshot_start: "2014-08-04"
+  snapshot_end: "2016-04-25"
+  snapshot_frequency: "W-MON"
+  # used only for weeks older than a series' ALFRED archive
+  backfill_release: {months: 2, days: 14}
+  expected_products: 3049
+  expected_stores: 10
+  expected_days: 1913
+  recent_days: 600
+forecast:
+  target: "sales"
+  horizon: 1
+  history_window: 28
+split:
+  train_end: "2016-02-28"
+  validation_end: "2016-03-27"
+  test_end: "2016-04-24"
+  rolling_origin: true
+  folds: 3
+  window_days: 28
+training:
+  seed: 42

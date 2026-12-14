@@ -1,0 +1,33 @@
+lstm:
+  hidden_dims: [128, 64]
+  dropout: 0.2
+  embeddings: {item: 16, store: 4, dept: 3, category: 2, state: 2}
+  batch_size: 1024
+  samples_per_epoch: 1000000
+  epochs: 15
+  learning_rate: 0.001
+  early_stopping_patience: 3
+  grad_clip: 1.0
+  loss: mse
+  optimizer: adam
+  scheduler: none
+tabular:
+  train_rows: 1000000
+lasso:
+  alphas: [0.0005, 0.005, 0.05]
+lightgbm:
+  num_leaves: 127
+  learning_rate: 0.05
+  n_estimators: 1500
+  min_child_samples: 100
+  colsample_bytree: 0.8
+  subsample: 0.8
+  subsample_freq: 1
+  early_stopping_rounds: 50
+random_forest:
+  n_estimators: 50
+  max_depth: 18
+  min_samples_leaf: 20
+  max_features: 0.5
+  max_samples: 0.5
+  train_rows: 600000

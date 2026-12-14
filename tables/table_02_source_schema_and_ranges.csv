@@ -1,0 +1,9 @@
+file,rows,column_count,first_date,last_date,columns
+sales_train_validation.csv,30490,1918,,,item_id;dept_id;cat_id;store_id;state_id;d_1;d_2;d_3;d_4;d_5;d_6;d_7
+calendar.csv,1969,13,2011-01-29,2016-06-19,date;wm_yr_wk;weekday;wday;month;year;event_name_1;event_type_1;event_name_2;event_type_2;snap_CA;snap_TX
+sell_prices.csv,6841121,4,,,store_id;item_id;wm_yr_wk;sell_price
+alfred_tsi.csv,16705,4,2000-01-01,2016-02-01,vintage_date;observation_date;value;reconstructed
+alfred_cpi.csv,74651,4,1947-01-01,2016-03-01,vintage_date;observation_date;value;reconstructed
+alfred_ics.csv,40865,4,1978-01-01,2016-03-01,vintage_date;observation_date;value;reconstructed
+alfred_unemployment.csv,73604,4,1948-01-01,2016-03-01,vintage_date;observation_date;value;reconstructed
+michigan_ics.csv,679,3,,,Month;YYYY;ICS_ALL

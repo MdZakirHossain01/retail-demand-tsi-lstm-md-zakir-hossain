@@ -1,0 +1,14 @@
+/data/raw/*
+/data/interim/*
+/data/processed/*
+!/data/**/.gitkeep
+/artifacts/checkpoints/*
+/artifacts/predictions/*
+!/artifacts/**/.gitkeep
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.log
